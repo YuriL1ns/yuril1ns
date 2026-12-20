@@ -1,111 +1,26 @@
-<h1 align='center'>
- <strong>
-  <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="50">
-   Bem vindo ao meu perfil
-  <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="50">
- </strong>
-</h1>
+### Olá, eu sou o Yuri 👋
 
-- 🚀 Atualmente trabalho como Fullstack Developer | Blockchain Developer
-- 📚 Diariamente estou buscando aprimorar meus conhecimentos sobre arquitetura, testes, performace e melhores práticas de desenvolvimento.
-- ✝️ Jesus é o único caminho. 
+Desenvolvo o **[Paddock System](https://paddocksystem.com.br)**, o sistema de gestão para estéticas automotivas e lojas de proteção de pintura (PPF, vitrificação e detalhamento). Cuido do produto de ponta a ponta: do site de vendas ao painel da estética, passando por cobrança, WhatsApp e IA.
 
+**No que estou trabalhando**
 
-<div align="center">
-  <a href="https://yuril1ns.github.io/linktreedev/links/">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=yuril1ns&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuril1ns&layout=compact&langs_count=7&theme=dark"/>
-</div>
+- 🚗 **Paddock System**: agenda, ordens de serviço com checklist e fotos, orçamento em PDF, garantia de PPF, estoque, financeiro e white label para cada estética.
+- 🤖 **[Conector de IA (MCP)](https://github.com/YuriL1ns/paddock-system-mcp)**: o dono da estética gerencia a operação conversando com o Claude, com login OAuth e as mesmas permissões do painel.
+- 💬 **Atendimento no WhatsApp**: API oficial da Meta, agendamento com sinal e lembretes automáticos.
 
-</div>
-<div style="display: inline_block"><br>
-  <img align="center" alt="Yuri-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Yuri-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-  <img align="center" alt="Yuri-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="Yuri-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Yuri-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Yuri-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Yuri-NextJs" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-line.svg">
-  <img align="center" alt="Yuri-NodeJs" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
-  <img align="center" alt="Yuri-Solidity" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/solidity/solidity-original.svg" />
-  <img align="center" alt="Yuri-GO" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg" />
-  <img align="center" alt="Yuri-Postgree" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" />
-  <img align="center" alt="Yuri-Docker" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original-wordmark.svg" />
-  <img align="center" alt="Yuri-Kubernetes" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain-wordmark.svg" />
-  <img align="center" alt="Yuri-Dart" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-plain-wordmark.svg" />
-  <img align="center" alt="Yuri-Swift" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg" />
-  <img align="center" alt="Yuri-Flutter" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" />
-          
-          
-          
-</div>
+**Stack do dia a dia**
 
- + ### Front-end
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?logo=cloudflare&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL_(Neon)-4169E1?logo=postgresql&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-6E56CF)
 
-<div style="margin-bottom: 5px;">
- <img alt="React" height="25" align="center" src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB"/>
- <img alt="NextJS" height="25" align="center" src="https://img.shields.io/badge/NextJS-20232A?style=flat&logo=next.js&logoColor=white"/>
- <img alt="TypeScript" height="25" align="center" src="https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white" />
- <img alt="SASS" height="25" align="center" src="https://img.shields.io/badge/Sass-CC6699?style=flat&logo=sass&logoColor=white" />
- <img alt="Tailwind" height="25" align="center" src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white" />
- <img alt="Styled-Components" height="25" align="center" src="https://img.shields.io/badge/Styled--Components-DB7093?style=flat&logo=styled-components&logoColor=white" />
-</div>
+**Contato**
 
-<div style="margin-top: 30px;">
- <img alt="Bootstrap" height="25" align="center" src="https://img.shields.io/badge/Bootstrap-563D7C?style=flat&logo=bootstrap&logoColor=white" />
- <img alt="Material--UI" height="25" align="center" src="https://img.shields.io/badge/Material--UI-0081CB?style=flat&logo=material-ui&logoColor=white" />
- <img alt="Material--UI" height="25" align="center" src="https://img.shields.io/badge/Chakra--UI-319795?style=flat&logo=chakra-ui&logoColor=white" />
-</div>
-<br>
+[paddocksystem.com.br](https://paddocksystem.com.br) · [LinkedIn](https://www.linkedin.com/in/yuri-lins-304a0523a) · contato@paddocksystem.com.br
 
- + ### Back-end
-<div>
- <img alt="NodeJS" height="25" align="center" src="https://img.shields.io/badge/Node.js-43853D?style=flat&logo=node.js&logoColor=white"/>
- <img alt="Express" height="25" align="center" src="https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white"/>
- <img alt="TypeScript" height="25" align="center" src="https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white" />
+✝️ Jesus é o único caminho.
 
-</div>
-<br>
-
- + ### Deploys and Database
-<div>
- <img alt="Vercel" height="25" align="center" src="https://img.shields.io/badge/-Vercel-000000?style=flat&logo=vercel&logoColor=white" />
- <img alt="Heroku" height="25" align="center" src="https://img.shields.io/badge/-Heroku-430098?style=flat&logo=heroku&logoColor=white" />
- <img alt="Netlify" height="25" align="center" src="https://img.shields.io/badge/-Netlify-00C7B7?style=flat&logo=netlify&logoColor=white" />
- <img alt="PostgreSQL" height="25" align="center" src="https://img.shields.io/badge/-PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white" />
- <img alt="MongoDB" height="25" align="center" src="https://img.shields.io/badge/-MongoDB-4EA94B?style=flat&logo=mongodb&logoColor=white" />
- <img alt="Oracle" height="25" align="center" src="https://img.shields.io/badge/-Oracle-F80000?style=flat&logo=oracle&logoColor=white" />
- <img alt="Firebase" height="25" align="center" src="https://img.shields.io/badge/-firebase-ffca28?style=flat&logo=firebase&logoColor=black" />
-</div>
-<br>
-
-##
-
-## 📫 Mídias sociais 📫
-<div>
-<!--    <a href="https://darkwood.fr"><img src="https://img.icons8.com/fluent/96/000000/domain.png" alt="darkwood"/></a> -->
- <a href="mailto:dev.yurilins@gmail.com" target="_blank">
-   <img height="50" width="50" src="https://img.icons8.com/color/96/000000/gmail.png" alt="email"/>
- </a>
- <a href="https://instagram.com/yurilins_" target="_blank">
-   <img height="50" width="50" src="https://img.icons8.com/color/96/000000/instagram-new.png" alt="instagram"/>
- </a>
- <a href="https://www.linkedin.com/in/yuri-lins-304a0523a" target="_blank">
-   <img height="50" width="50" src="https://img.icons8.com/color/96/000000/linkedin.png" alt="linkedin"/>
- </a>
-   <a href="https://www.youtube.com/channel/UCma7k1JI6HVex593sEGGkGQ" target="_blank">
-    <img height="50" width="50" src="https://img.icons8.com/color/96/000000/youtube.png" alt="youtube"/>
- </a>
-  </a>
-   <a href="https://api.whatsapp.com/send?phone=5577988756739" target="_blank">
-    <img height="50" width="50" src="https://img.icons8.com/color/96/000000/whatsapp.png" alt="whatsapp"/>
- </a>
-</div>
- 
-<div> 
-
-
- 
-  ![Snake animation](https://github.com/yuril1ns/yuril1ns/blob/output/github-contribution-grid-snake.svg)
- 
-</div>
+<sub>🇺🇸 I build Paddock System, a management platform for car detailing and paint protection shops in Brazil, and its AI connector (MCP) for Claude.</sub>
